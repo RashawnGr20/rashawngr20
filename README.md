@@ -1,14 +1,6 @@
 ## hello, im Rashawn
 
-  <img src="IMG_7240.JPG" width="330" height="400"/>
-
 Second-year student studying Math and Computer Science at McMaster University 
-
-📂 featured stuff
-- 🔹 **LookFirst** —  Computer vision–based driver training system to evaluate observational awareness
-before on-road instruction.
-- 🔹 **Two-Class & Multi-Class Classification** —  basic classification methods and how they extend from binary (two-class) problems to multi-class settings.
-
 
 ### 📫 reach me
 - <a href="https://www.linkedin.com/in/rashawn-grant-rhooms-b4018733b/">
