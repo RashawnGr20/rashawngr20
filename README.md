@@ -1,6 +1,6 @@
 ## hello, im Rashawn
 
-Second-year student studying Math and Computer Science at McMaster University 
+Third-year student studying Math and Computer Science at McMaster University 
 
 ### 📫 reach me
 - <a href="https://www.linkedin.com/in/rashawn-grant-rhooms-b4018733b/">
